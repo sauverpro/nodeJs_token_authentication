@@ -4,8 +4,8 @@
   "description": "node js for testing api and crud operations",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
   },
   "author": "sauveur",
   "dependencies": {
